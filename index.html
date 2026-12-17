@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hái hoa vần</title>
-<meta name="claude:search" content="Trò chơi chính tả tiếng Việt cho học sinh tiểu học: chạm vào từng bông hoa trong khu vườn, chọn tiếng đúng để hoàn thành cụm từ. Hai bộ vần iu/ưu và im/iêm, có gợi ý nghĩa, đọc to, ngôi sao thưởng và màn hình tổng kết. Giống trò chơi hái hoa dân chủ, bài tập điền vần dạng trắc nghiệm.">
 <meta name="description" content="Trò chơi luyện chính tả vần iu/ưu và im/iêm cho học sinh tiểu học. Chạm vào bông hoa, chọn tiếng đúng theo nghĩa của từ.">
 <meta property="og:title" content="Hái hoa vần – luyện chính tả iu/ưu, im/iêm">
 <meta property="og:description" content="Trò chơi luyện chính tả cho học sinh tiểu học. Chạm vào bông hoa, chọn tiếng đúng theo nghĩa của từ.">
@@ -369,8 +368,7 @@ document.addEventListener('keydown', e => {
 if ('speechSynthesis' in window) { findVoice(); speechSynthesis.addEventListener?.('voiceschanged', findVoice); }
 
 function start(d){ load(d); render(); }
-window.claude?.hot?.snapshot?.(() => S);
-window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? null);
+start(null);
 }
 </script>
 </body>
